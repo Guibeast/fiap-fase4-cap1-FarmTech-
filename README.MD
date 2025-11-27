@@ -9,7 +9,7 @@
 # FarmTech Solutions - Assistente Agrícola Inteligente
 
 ## Nome do grupo
-Turma XX - Grupo XX
+Turma R - Grupo 36
 
 ## 👨‍🎓 Integrantes: 
 - <a href="#">Guilherme da Nóbrega Gontijo - RM562211</a>
